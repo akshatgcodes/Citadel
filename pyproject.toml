@@ -20,7 +20,7 @@ dependencies = [
 ]
 
 [dependency-groups]
-dev = ["pytest>=9.2.0", "ruff>=0.17.6", "mypy>=2.4.1", "types-PyYAML"]
+dev = ["pytest>=9.2.0", "ruff>=0.17.7", "mypy>=2.4.1", "types-PyYAML"]
 
 [project.scripts]
 citadel = "citadel.cli:main"
