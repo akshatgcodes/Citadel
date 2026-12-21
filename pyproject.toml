@@ -14,13 +14,13 @@ dependencies = [
     "numpy>=1.26",
     "pydantic>=2.14.4",
     "pydantic-settings>=2.16.4",
-    "pyyaml>=6.0.4",
+    "pyyaml>=6.0.5",
     "trafilatura>=2.4.0",
-    "torch>=2.15.0",
+    "torch>=2.16.0",
 ]
 
 [dependency-groups]
-dev = ["pytest>=9.2.0", "ruff>=0.17.7", "mypy>=2.4.1", "types-PyYAML"]
+dev = ["pytest>=9.2.0", "ruff>=0.17.8", "mypy>=2.5.0", "types-PyYAML"]
 
 [project.scripts]
 citadel = "citadel.cli:main"
